@@ -348,7 +348,7 @@ document.addEventListener('DOMContentLoaded', function() {
       var body = 'Name: ' + name + '\nEmail: ' + v('contact-email') +
         '\nOrganisation: ' + v('contact-organisation') + '\nReason: ' + reason +
         '\n\n' + v('contact-message');
-      window.location.href = 'mailto:nina.hosseinikivanani@ext.uni.lu?subject=' +
+      window.location.href = 'mailto:nina.kivanani@gmail.com?subject=' +
         encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     });
   }
