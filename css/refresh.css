@@ -402,3 +402,30 @@ body.dark .place-chip .num, body.dark .place-card .num { color: #0f161d; }
 .place-index-list > li { margin-bottom: 10px; }
 .place-index-list ul { margin: 2px 0 0; padding-left: 18px; font-size: 15px; }
 @media (max-width: 767px) { .inset-wrap { width: 30%; } .place-card { padding: 18px; } }
+
+/* ---------- publications: a plain list, no boxes ---------- */
+.publication-year-group, .publication-year-group:first-of-type { margin-top: 36px; }
+.publication-year-header, .publication-year-block, .publication-year-block .publication-item,
+.publication-item, .publication-item.featured-publication {
+  background: none; border-radius: 0; box-shadow: none; border-left: 0; transform: none;
+}
+.publication-year-header { padding: 0 0 8px; border-bottom: 1px solid var(--ink-3); }
+.publication-year-header h3 { font-family: var(--serif); font-weight: 500; font-size: 28px; color: var(--ink); }
+.publication-year-block { overflow: visible; }
+.publication-year-block .publication-item,
+.publication-item {
+  margin: 0; padding: 14px 0;
+  border: 0; border-bottom: 1px solid var(--line);
+}
+.publication-year-block .publication-item:last-child { border-bottom: 0; }
+.publication-year-block .publication-item:hover, .publication-item:hover { background: none; box-shadow: none; transform: none; }
+.publications-list .publication-title h4 { font-family: var(--sans); font-size: 16px; font-weight: 600; line-height: 1.4; margin: 0 0 3px; max-width: 80ch; }
+.publications-list .publication-authors { font-size: 14px; line-height: 1.45; margin: 0 0 2px; max-width: 80ch; }
+.publications-list .publication-venue { font-style: normal; font-size: 14px; line-height: 1.45; margin: 0; color: var(--ink-3); max-width: 80ch; }
+.publication-item .publication-links { margin-top: 6px; gap: 4px 16px; }
+.publication-item .link-btn {
+  padding: 0; border: 0; background: none; border-radius: 0; min-height: 0;
+  font-size: 14px; font-weight: 600; color: var(--blue) !important; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px;
+}
+.publication-item .link-btn:hover { background: none; color: var(--ink) !important; }
+.bibtex-citation { margin-top: 8px; border-radius: 6px; font-size: 13px; }
