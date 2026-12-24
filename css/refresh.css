@@ -487,3 +487,11 @@ body.dark .gpin { color: #0f161d; }
 }
 #activities .act-sub { list-style: none; margin: 6px 0 0; padding: 0; color: var(--ink-2); font-size: 15px; line-height: 1.6; }
 #activities .act-sub li { padding: 3px 0; }
+#activities .act-people { list-style: none; margin: 8px 0 0; padding: 0; }
+#activities .act-people li { display: grid; grid-template-columns: minmax(150px, 1fr) minmax(0, 2fr) minmax(120px, 0.9fr); gap: 4px 20px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.5; }
+#activities .act-people li:first-child { border-top: 0; }
+#activities .act-people .who { font-weight: 600; color: var(--ink); }
+#activities .act-people .what { color: var(--ink-2); }
+#activities .act-people .term { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+#activities .act-subhead { font: 600 15px/1.4 var(--sans); color: var(--ink); margin: 20px 0 0; }
+@media (max-width: 767px) { #activities .act-people li { grid-template-columns: 1fr; gap: 0; padding: 10px 0; } }
