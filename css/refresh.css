@@ -495,3 +495,7 @@ body.dark .gpin { color: #0f161d; }
 #activities .act-people .term { color: var(--ink-3); font-variant-numeric: tabular-nums; }
 #activities .act-subhead { font: 600 15px/1.4 var(--sans); color: var(--ink); margin: 20px 0 0; }
 @media (max-width: 767px) { #activities .act-people li { grid-template-columns: 1fr; gap: 0; padding: 10px 0; } }
+#activities .act-compact .act-row { padding: 9px 0; align-items: baseline; }
+#activities .act-compact .act-when { padding-top: 0; }
+#activities .act-compact .act-title { font-weight: 500; font-size: 16px; }
+@media (max-width: 767px) { #activities .act-compact .act-row { grid-template-columns: 56px minmax(0, 1fr); gap: 12px; padding: 9px 0; } }
