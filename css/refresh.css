@@ -429,3 +429,8 @@ body.dark .place-chip .num, body.dark .place-card .num { color: #0f161d; }
 }
 .publication-item .link-btn:hover { background: none; color: var(--ink) !important; }
 .bibtex-citation { margin-top: 8px; border-radius: 6px; font-size: 13px; }
+
+/* two small insets stacked in the corner */
+.inset-stack { position: absolute; right: 12px; top: 12px; width: 21%; min-width: 120px; display: flex; flex-direction: column; gap: 10px; }
+.inset-stack .inset-wrap { position: relative; right: auto; top: auto; width: 100%; min-width: 0; }
+@media (max-width: 767px) { .inset-stack { width: 30%; } }
