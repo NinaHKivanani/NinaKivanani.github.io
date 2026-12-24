@@ -160,6 +160,13 @@ function activateSection(sectionId, updateHistory = true) {
         return;
     }
 
+    // The About page was merged into Home; old #about links land on the biography.
+    let scrollToId = null;
+    if (sectionId === "#about") {
+        sectionId = "#home";
+        scrollToId = "bio";
+    }
+
     const section = document.querySelector(sectionId);
     if (!section || !section.classList.contains("section")) {
         return;
@@ -180,6 +187,10 @@ function activateSection(sectionId, updateHistory = true) {
 
     section.classList.add("active");
     section.scrollTop = 0;
+    if (scrollToId) {
+        const target = document.getElementById(scrollToId);
+        if (target) { target.scrollIntoView(); }
+    }
 
     if (updateHistory && window.location.hash !== sectionId) {
         window.history.pushState(null, "", sectionId);
