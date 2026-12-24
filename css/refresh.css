@@ -259,7 +259,7 @@ body.dark .link-btn:hover { color: #0f161d !important; }
 }
 
 /* ---------- footer ---------- */
-.connect-footer, body.dark .connect-footer { border-top: 1px solid var(--line); background: none; text-align: left; }
+.connect-footer, body.dark .connect-footer { border-top: 1px solid var(--line); background: none; text-align: center; }
 .connect-footer h3 { font-family: var(--serif); font-weight: 500; font-size: 22px; text-transform: none; color: var(--ink); }
 .connect-links a { background: transparent; border: 1px solid var(--line); color: var(--ink-2); }
 .connect-links a:hover { color: var(--blue); border-color: var(--blue); }
