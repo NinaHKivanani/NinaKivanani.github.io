@@ -461,3 +461,27 @@ body.dark .gpin { color: #0f161d; }
 .map-switch button { padding: 8px 16px; border: 0; background: var(--surface); color: var(--ink-2); font: 600 14px var(--sans); cursor: pointer; }
 .map-switch button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 @media (max-width: 767px) { .globe-controls { bottom: 0; } }
+
+/* ---------- Activities ---------- */
+#activities .act-jump { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 8px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+#activities .act-jump a { color: var(--ink-2); text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
+#activities .act-jump a:hover, #activities .act-jump a:focus-visible { color: var(--blue); border-bottom-color: var(--blue); }
+#activities .act-block { max-width: 880px; margin: 0; padding: 40px 0 8px; scroll-margin-top: 16px; }
+#activities .act-heading { font: 500 28px/1.2 var(--serif); color: var(--ink); margin: 0 0 6px; text-wrap: balance; }
+#activities .act-intro { margin: 0 0 8px; color: var(--ink-3); font-size: 15px; }
+#activities .act-list { list-style: none; margin: 14px 0 0; padding: 0; border-top: 1px solid var(--line); }
+#activities .act-row { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 4px 28px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+#activities .act-when { color: var(--ink-3); font-size: 14px; line-height: 1.6; padding-top: 3px; font-variant-numeric: tabular-nums; }
+#activities .act-title { font: 600 17px/1.4 var(--sans); color: var(--ink); margin: 0; text-wrap: balance; }
+#activities .act-kind { display: inline-block; margin-right: 6px; padding: 1px 8px; border: 1px solid var(--line); border-radius: 999px; font: 500 12.5px/1.6 var(--sans); color: var(--blue); vertical-align: 2px; }
+#activities .act-meta { margin: 3px 0 0; color: var(--ink-2); font-size: 15px; line-height: 1.55; }
+#activities .act-desc { margin: 6px 0 0; color: var(--ink-2); font-size: 15px; line-height: 1.65; max-width: 68ch; }
+#activities .act-link { margin: 8px 0 0; font-size: 15px; }
+#activities .act-link a, #activities .act-desc a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+#activities .act-link a:hover { text-decoration-thickness: 2px; }
+@media (max-width: 767px) {
+  #activities .act-row { grid-template-columns: 1fr; gap: 2px; padding: 16px 0; }
+  #activities .act-when { padding-top: 0; }
+  #activities .act-heading { font-size: 24px; }
+  #activities .act-block { padding-top: 28px; }
+}
