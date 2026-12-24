@@ -434,3 +434,30 @@ body.dark .place-chip .num, body.dark .place-card .num { color: #0f161d; }
 .inset-stack { position: absolute; right: 12px; top: 12px; width: 21%; min-width: 120px; display: flex; flex-direction: column; gap: 10px; }
 .inset-stack .inset-wrap { position: relative; right: auto; top: auto; width: 100%; min-width: 0; }
 @media (max-width: 767px) { .inset-stack { width: 30%; } }
+
+/* ---------- globe ---------- */
+:root { --globe-land: #e1e8ec; --globe-land-hi: #bfd2db; }
+body.dark { --globe-land: #1f2b36; --globe-land-hi: #324a5b; }
+.map-stage { position: relative; }
+.map-stage.is-globe .flat-map { display: none; }
+.globe-wrap { position: relative; width: min(100%, 680px); margin: 0 auto; aspect-ratio: 1; }
+.globe-wrap[hidden] { display: none; }
+.globe-canvas { display: block; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; border-radius: 50%; }
+.globe-canvas:active { cursor: grabbing; }
+.globe-pins { position: absolute; inset: 0; pointer-events: none; }
+.gpin {
+  position: absolute; left: 0; top: 0; width: 22px; height: 22px; padding: 0; border: 2px solid var(--surface); border-radius: 50%;
+  display: grid; place-items: center; font: 700 11px/1 var(--sans); color: #fff; background: var(--ink); cursor: pointer; pointer-events: auto;
+}
+.gpin-base { background: var(--red); } .gpin-work { background: var(--blue); }
+body.dark .gpin { color: #0f161d; }
+.gpin.is-selected { box-shadow: 0 0 0 3px var(--red); z-index: 2; }
+.gpin:hover { box-shadow: 0 0 0 3px var(--ink-3); }
+.globe-controls { position: absolute; right: 0; bottom: 8px; display: flex; flex-direction: column; gap: 6px; }
+.globe-controls button { min-width: 40px; min-height: 40px; padding: 0 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink-2); font: 600 14px var(--sans); cursor: pointer; }
+.globe-controls button:hover { color: var(--blue); border-color: var(--blue); }
+.map-switch { display: inline-flex; margin: 14px 0 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.map-switch[hidden] { display: none; }
+.map-switch button { padding: 8px 16px; border: 0; background: var(--surface); color: var(--ink-2); font: 600 14px var(--sans); cursor: pointer; }
+.map-switch button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+@media (max-width: 767px) { .globe-controls { bottom: 0; } }

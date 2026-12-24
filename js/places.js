@@ -17,6 +17,7 @@
     card.className = "place-card " + (pin ? (pin.classList.contains("pin-base") ? "t-base" : pin.classList.contains("pin-work") ? "t-work" : "t-visit") : "");
     var title = li.getAttribute("data-title");
     var bullets = li.querySelector("ul").innerHTML;
+    root.dispatchEvent(new CustomEvent("placeselect", { detail: { n: n } }));
     card.innerHTML = '<h3><span class="num">' + n + "</span>" + title + "</h3><ul>" + bullets + "</ul>";
   }
 

@@ -26,7 +26,7 @@
       var pins = map.querySelectorAll(".pin");
       var rows = map.querySelectorAll(".place-chip");
       routes.forEach(function (r) {
-        var len = r.getTotalLength();
+        var len = 0; try { len = r.getTotalLength(); } catch (e) {}
         r.style.strokeDasharray = len;
         r.style.strokeDashoffset = len;
       });
@@ -48,7 +48,7 @@
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) { if (e.isIntersecting) { play(); io.disconnect(); } });
       }, { threshold: 0.35 });
-      io.observe(map.querySelector(".map-figure"));
+      io.observe(map.querySelector(".map-stage") || map.querySelector(".map-figure"));
 
       /* 3. Pins answer hover and focus (same trigger as the list highlight) */
       map.querySelectorAll("[data-pin]").forEach(function (el) {
